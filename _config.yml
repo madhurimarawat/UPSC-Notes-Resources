@@ -1,12 +1,10 @@
+
 # ==========================================
 # UPSC Notes Resources
-# Jekyll + Architect Theme
+# Jekyll + Merlot Theme
 # ==========================================
 
-# ------------------------------------------
 # Site Information
-# ------------------------------------------
-
 title: "UPSC Notes Resources"
 tagline: "Organized Study Materials for UPSC Civil Services Examination"
 
@@ -21,49 +19,30 @@ description: >-
 url: "https://madhurimarawat.github.io"
 baseurl: "/UPSC-Notes-Resources"
 
-# ------------------------------------------
 # Author Information
-# ------------------------------------------
-
 author:
   name: "Madhurima Rawat"
 
-# ------------------------------------------
 # Repository Information
-# ------------------------------------------
-
 repository: madhurimarawat/UPSC-Notes-Resources
 
-# ------------------------------------------
 # Language and Localization
-# ------------------------------------------
-
 lang: en-US
 timezone: Asia/Kolkata
 
-# ------------------------------------------
 # Theme Configuration
-# ------------------------------------------
+remote_theme: pages-themes/merlot@v0.2.0
 
-theme: jekyll-theme-architect
-
-# Display the GitHub repository download links
+# Display GitHub repository download links
 show_downloads: true
 
-# ------------------------------------------
 # SEO and Social Sharing
-# ------------------------------------------
-
-# Author's GitHub profile
 social:
   name: "Madhurima Rawat"
   links:
     - "https://github.com/madhurimarawat"
 
-# ------------------------------------------
 # Markdown and Code Highlighting
-# ------------------------------------------
-
 markdown: kramdown
 highlighter: rouge
 
@@ -72,17 +51,10 @@ kramdown:
   math_engine: mathjax
   syntax_highlighter: rouge
 
-# ------------------------------------------
 # Permalinks and Build Settings
-# ------------------------------------------
-
 permalink: pretty
 
-# ------------------------------------------
 # Files and Directories to Exclude
-# ------------------------------------------
-
-# These files will not be included in the generated website
 exclude:
   - Gemfile
   - Gemfile.lock
