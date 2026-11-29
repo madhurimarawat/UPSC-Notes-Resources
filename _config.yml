@@ -1,0 +1,94 @@
+# ==========================================
+# UPSC Notes Resources
+# Jekyll + Architect Theme
+# ==========================================
+
+# ------------------------------------------
+# Site Information
+# ------------------------------------------
+
+title: "UPSC Notes Resources"
+tagline: "Organized Study Materials for UPSC Civil Services Examination"
+
+description: >-
+  A thoughtfully organized collection of UPSC preparation notes,
+  handwritten study materials, curated resources, current affairs,
+  mind maps, previous-year questions, and revision guides.
+  Designed to support concept clarity, effective learning,
+  and efficient exam preparation.
+
+# Website URL and repository path
+url: "https://madhurimarawat.github.io"
+baseurl: "/UPSC-Notes-Resources"
+
+# ------------------------------------------
+# Author Information
+# ------------------------------------------
+
+author:
+  name: "Madhurima Rawat"
+
+# ------------------------------------------
+# Repository Information
+# ------------------------------------------
+
+repository: madhurimarawat/UPSC-Notes-Resources
+
+# ------------------------------------------
+# Language and Localization
+# ------------------------------------------
+
+lang: en-US
+timezone: Asia/Kolkata
+
+# ------------------------------------------
+# Theme Configuration
+# ------------------------------------------
+
+theme: jekyll-theme-architect
+
+# Display the GitHub repository download links
+show_downloads: true
+
+# ------------------------------------------
+# SEO and Social Sharing
+# ------------------------------------------
+
+# Author's GitHub profile
+social:
+  name: "Madhurima Rawat"
+  links:
+    - "https://github.com/madhurimarawat"
+
+# ------------------------------------------
+# Markdown and Code Highlighting
+# ------------------------------------------
+
+markdown: kramdown
+highlighter: rouge
+
+kramdown:
+  input: GFM
+  math_engine: mathjax
+  syntax_highlighter: rouge
+
+# ------------------------------------------
+# Permalinks and Build Settings
+# ------------------------------------------
+
+permalink: pretty
+
+# ------------------------------------------
+# Files and Directories to Exclude
+# ------------------------------------------
+
+# These files will not be included in the generated website
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .github
+  - .gitignore
+  - LICENSE
+  - CONTRIBUTING.md
