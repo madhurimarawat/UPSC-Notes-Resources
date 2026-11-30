@@ -1,6 +1,6 @@
 # ==========================================
 # UPSC Notes Resources
-# Jekyll + Merlot Theme
+# Jekyll + Slate Theme
 # ==========================================
 
 # Site Information
@@ -30,7 +30,7 @@ lang: en-US
 timezone: Asia/Kolkata
 
 # Theme Configuration
-remote_theme: pages-themes/merlot@v0.2.0
+remote_theme: pages-themes/slate@v0.2.0
 
 # Display GitHub repository download links
 show_downloads: true
